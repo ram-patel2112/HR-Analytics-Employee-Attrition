@@ -44,7 +44,7 @@ Microsoft Excel (data cleaning, EDA, pivot tables) | Tableau Public (interactive
 
 ## Files
 - [HR_Attrition_Analysis.xlsx](HR_Attrition_Analysis.xlsx): cleaned dataset, data dictionary, data checks and pivot analysis
-- [HR_Attrition_Dashboard.twbx](HR Attrition Dashboard.twbx): Tableau workbook
+- [HR Attrition Dashboard.twbx](HR%20Attrition%20Dashboard.twbx): Tableau workbook
 - [Executive Summary](Executive Summary.pdf): Report Document
 
 ## Author
