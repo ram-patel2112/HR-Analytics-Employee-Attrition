@@ -45,7 +45,7 @@ Microsoft Excel (data cleaning, EDA, pivot tables) | Tableau Public (interactive
 ## Files
 - [HR_Attrition_Analysis.xlsx](HR_Attrition_Analysis.xlsx): cleaned dataset, data dictionary, data checks and pivot analysis
 - [HR Attrition Dashboard.twbx](HR%20Attrition%20Dashboard.twbx): Tableau workbook
-- [Executive Summary](Executive Summary.pdf): Report Document
+- [HR_Attrition_Executive_Summary.pdf](HR_Attrition_Executive_Summary.pdf): two-page summary of the findings and recommendations
 
 ## Author
 Ram D Patel | https://www.linkedin.com/in/ram-d-patel-6b269330b/
